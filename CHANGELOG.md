@@ -1,6 +1,12 @@
 # Changelog
 
 Generated from conventional commits. Only `feat:` and `fix:` entries appear.
+## [0.1.0a14] — 2026-12-09
+
+### Fixed
+- **deps:** Depend on griffelib 2.x, not griffe 1.x
+
+
 ## [0.1.0a13] — 2026-06-01
 
 ### Added
