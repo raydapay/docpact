@@ -21,7 +21,11 @@ classifiers = [
 ]
 dependencies = [
     # Docstring parsing. See ADR-001 for why griffe is the chosen foundation.
-    "griffe>=1.5,<2.0",
+    # griffelib is the library half of griffe 2.x (the `griffe` package is a
+    # thin wrapper that adds the CLI, which docpact does not use). Depending on
+    # it directly keeps one provider of the `griffe/` import folder in a shared
+    # environment (fastmcp-slim also requires griffelib>=2).
+    "griffelib>=2.3,<3",
     # CLI framework. click is the standard choice; argparse considered but ergonomics worse for subcommands.
     "click>=8.1",
     # Structured terminal output.
